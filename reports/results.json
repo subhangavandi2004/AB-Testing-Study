@@ -1,0 +1,16 @@
+{
+  "setup": {
+    "baseline_rate": 0.1,
+    "relative_lift": 0.1,
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "simulations_per_check": 20000,
+    "seed": 42
+  },
+  "planned_sample_size_per_arm": 14751,
+  "aa_false_positive_rate": 0.04895,
+  "empirical_power_at_planned_n": 0.79715,
+  "empirical_power_at_one_third_n": 0.36255,
+  "peeking_false_positive_rate_10_looks": 0.19105,
+  "ci_coverage_95": 0.9517
+}
